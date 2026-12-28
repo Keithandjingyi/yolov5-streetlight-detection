@@ -1,0 +1,6 @@
+# Generated locally with python tools/make_demo.py
+path: datasets/demo
+train: images/train
+val: images/val
+nc: 2
+names: ['on', 'off']

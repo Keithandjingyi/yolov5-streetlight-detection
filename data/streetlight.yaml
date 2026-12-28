@@ -1,0 +1,6 @@
+# Relative to this repository, not to the data/ directory.
+path: datasets/streetlight
+train: images/train
+val: images/val
+nc: 2
+names: ['on', 'off']
